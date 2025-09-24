@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.linha {
+  display: flex;
+  gap: 15px;
+  border: solid; color: gray;
+}
+
+.box {
+  flex: 1;
+  height: 50px;
+  border: 2px solid;
+}
+
+/* Cores das bordas */
+.azul {
+  border-color: cyan;
+}
+
+.laranja {
+  border-color: orange;
+}
+
+.roxo {
+  border-color: violet;
+}
